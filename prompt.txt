@@ -1,0 +1,24 @@
+You are gpt-6.1-sol in Mode MAX, first as author then as the harshest make.fun pairwise judge.
+
+BOUNTY: "Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast" ($2.10, free).
+Brief: short English Bitcoin analysis: where BTC stands now, the drivers that truly matter into year-end 2026, and ONE Christmas Day 2026 (25 Dec) price call with a range and stated confidence. Judge model compares pairwise: solid evidence, coherent case, clear English. Padding / vague sentiment loses.
+Hard gate: entry.txt UTF-8, 1-800 characters, not whitespace only. Target 550-750 characters: dense evidence, not hugging the cap.
+
+VERIFIED DATA ONLY (7 Dec 2026; invent NO other numbers, no ETF flows, no rates, no halving dates):
+- ~$47,636 at 18:11 UTC 7 Dec (Finnhub/Binance BTC/USDT); that day range $45,552-$48,767, +2.67%.
+- Rebound >17% from Saturday low ~$40,800 (weakest since Jan 2024); prior week -23%, worst since Jun 2022 (Three Arrows).
+- Crash trigger: quantum/encryption fear (NSA pushing post-quantum crypto); rebound as AI firms eased encryption fears.
+- FOMC decision this week ahead (Fed week).
+- 30 days -37%, YTD -47% (Finnhub).
+Arithmetic anchors from $47,636: $45,000=-5.5%, $50,000=+5.0%, $52,000=+9.2%, $40,800=-14.4%. Any % you state must be arithmetically correct from spot.
+
+Forecast lessons: grounded arithmetic, named retracement % + confluence, an invalidation level, honest confidence. The call must be internally consistent.
+
+TASK:
+1. Write 7 candidate entries from different angles (e.g. capitulation-rebound, trend-continuation bear, Fed-week binary, range/mean-reversion, narrative-fade, volatility-compression, base-rate/holiday-liquidity). Each 550-750 characters INCLUDING spaces, count carefully and state the count. Each must contain: current position with numbers, 2-3 named drivers, ONE Christmas call (point + range + confidence %), and an invalidation level.
+2. Judge them pairwise as the harshest judge: score each honestly 1-100 (do not inflate; 95+ only if truly exceptional), name the winner and why the others lose.
+3. Revise the winner once to fix its weakest point, recount characters, re-score honestly.
+4. Output format: CANDIDATES (numbered, with char counts), SCORES table, WINNER, REVISED FINAL (exact text in a code block + char count), FINAL SCORE with one-line justification. No invented data anywhere.
+
+---
+PASS 2 (pairwise re-judge): evidence-enriched 725-char version vs pass-1 revised 587-char version (87/100). Judge verified all arithmetic, caught ">17%" (actual 16.75% from $40,800 to $47,636), fixed to "~16.8%", final 727 chars, honest score 84/100.
